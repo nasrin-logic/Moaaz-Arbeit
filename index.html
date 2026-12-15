@@ -115,8 +115,8 @@ function loop(now) {
   if (turbo > 0) text("⚡ TURBO! ⚡", 68, 26);
   if (state !== "play") {
     text(state === "over" ? `Crash! ${score} Punkte` : "Gute Fahrt, Moaaz!", h/2 - 40, 30);
-    text("⚡ = Turbo, dann bist du unbesiegbar", h/2, 18);
-    text("Tippen oder Leertaste zum Start", h/2 + 32, 18);
+    text("Bist du bereit? Los geht's!", h/2, 18);
+    // text("Tippen oder Leertaste zum Start", h/2 + 32, 18);
   }
   requestAnimationFrame(loop);
 }
