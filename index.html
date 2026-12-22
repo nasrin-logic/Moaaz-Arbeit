@@ -111,11 +111,11 @@ function loop(now) {
   x.fillStyle = "#fff"; x.textAlign = "center"; x.font = "bold 20px sans-serif";
   x.fillText(land, w/2, gy + 24, road * 0.65); x.font = "16px sans-serif"; x.fillText(capital + "  ↓", w/2, gy + 43);
   x.restore();
-  text(`📦 ${score}   ${"❤️".repeat(lives)}`, 34, 22);
+  text(`📦 ${score}   ${"🌟".repeat(lives)}`, 34, 22);
   if (turbo > 0) text("⚡ TURBO! ⚡", 68, 26);
   if (state !== "play") {
     text(state === "over" ? `Crash! ${score} Punkte` : "Gute Fahrt, Moaaz!", h/2 - 40, 30);
-    text("Bist du bereit? Los geht's!", h/2, 18);
+    text("Bist du bereit? START", h/2, 18);
     // text("Tippen oder Leertaste zum Start", h/2 + 32, 18);
   }
   requestAnimationFrame(loop);
